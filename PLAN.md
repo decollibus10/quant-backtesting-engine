@@ -2,7 +2,7 @@
 
 ## Summary
 
-- Use `/Users/moof/Documents/Claude/Projects/Technical Analysis bot` as the repo root and create public GitHub repo `decollibus10/quant-engine`.
+- Use `~/Documents/Claude/Projects/Technical Analysis bot` as the repo root and create public GitHub repo `decollibus10/quant-engine`.
 - Build the research engine through Phase 5: scaffold, Alpaca-first data, backtests, core strategies, optimization, and walk-forward.
 - Default path: SPY, `5Min`, Alpaca free IEX feed, offline fixture tests in CI.
 - Scope strategies to #1-3: SMA Crossover, RSI Mean Reversion, Donchian Breakout. No live trading.

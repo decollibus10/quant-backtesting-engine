@@ -8,16 +8,16 @@ A trading idea can sound great and still lose money. Backtesting shows how a str
 
 ## ✅ What it does
 
-- 📥 **Fetches historical price data** ("candles", the open/high/low/close prices for each time slice) from Alpaca, Yahoo Finance, or Stooq, and caches it locally.
-- 🔁 **Runs backtests** with [Backtrader](https://www.backtrader.com/), a Python backtesting library.
-- 📊 **Writes reports:** stats, equity curve (account value over time), trade log, a chart, and an HTML tearsheet.
-- 🧪 **Includes strategies:** `sma_cross` (moving-average crossover), `rsi_meanrev` (RSI mean reversion), `donchian_breakout`, and a `buy_and_hold` benchmark.
-- 🛡️ **Manages risk:** active strategies size positions by risk and use a stop-loss.
-- 🔍 **Optimizes and walk-forward tests:** searches parameter ranges, then checks settings on later data they weren't tuned on.
+- **Fetches historical price data** ("candles", the open/high/low/close prices for each time slice) from Alpaca, Yahoo Finance, or Stooq, and caches it locally.
+- **Runs backtests** with [Backtrader](https://www.backtrader.com/), a Python backtesting library.
+- **Writes reports:** stats, equity curve (account value over time), trade log, a chart, and an HTML tearsheet.
+- **Includes strategies:** `sma_cross` (moving-average crossover), `rsi_meanrev` (RSI mean reversion), `donchian_breakout`, and a `buy_and_hold` benchmark.
+- **Manages risk:** active strategies size positions by risk and use a stop-loss.
+- **Optimizes and walk-forward tests:** searches parameter ranges, then checks settings on later data they weren't tuned on.
 
 Live trading is intentionally out of scope.
 
-## 🚀 How to try it
+## How to try it
 
 Install dependencies with [uv](https://docs.astral.sh/uv/):
 
@@ -56,7 +56,7 @@ Walk-forward test:
 uv run quant walkforward --strategy sma_cross --symbol SPY --from 2022-01-01 --to 2024-12-31 --train 180d --test 30d --params fast=5..30:5,slow=40..120:20
 ```
 
-## 🔧 For developers
+## For developers
 
 ### Outputs
 
@@ -102,4 +102,4 @@ CI runs the same checks. Tests are offline by default; live data checks are mark
 
 ---
 
-🏷️ **Keywords:** quantitative finance, quant, backtesting, algorithmic trading, trading strategies, Python, Backtrader, stock market, intraday trading, walk-forward optimization, risk management
+**Keywords:** quantitative finance, quant, backtesting, algorithmic trading, trading strategies, Python, Backtrader, stock market, intraday trading, walk-forward optimization, risk management
